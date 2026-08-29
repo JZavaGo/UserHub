@@ -7,7 +7,12 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="CK.DB.User.UserGitHub" Version="15.0.2" />
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.10"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Folder Include="Features\"/>
     </ItemGroup>
 
 </Project>
