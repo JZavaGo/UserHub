@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jdc98\\Downloads\\UserHub\\UserHub\\UserHub.csproj": {}
+    "C:\\Users\\jzava\\RiderProjects\\UserHub\\UserHub\\UserHub.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jdc98\\Downloads\\UserHub\\UserHub\\UserHub.csproj": {
+    "C:\\Users\\jzava\\RiderProjects\\UserHub\\UserHub\\UserHub.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jdc98\\Downloads\\UserHub\\UserHub\\UserHub.csproj",
+        "projectUniqueName": "C:\\Users\\jzava\\RiderProjects\\UserHub\\UserHub\\UserHub.csproj",
         "projectName": "UserHub",
-        "projectPath": "C:\\Users\\jdc98\\Downloads\\UserHub\\UserHub\\UserHub.csproj",
-        "packagesPath": "C:\\Users\\jdc98\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jdc98\\Downloads\\UserHub\\UserHub\\obj\\",
+        "projectPath": "C:\\Users\\jzava\\RiderProjects\\UserHub\\UserHub\\UserHub.csproj",
+        "packagesPath": "C:\\Users\\jzava\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\jzava\\RiderProjects\\UserHub\\UserHub\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\jdc98\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\jzava\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -74,7 +74,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\jdc98\\.dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
