@@ -10,4 +10,7 @@ public class AppUser
     public DateTime BirthDate { get; set; }
     public string Country { get; set; }
     public string Bio { get; set; }
+    public string Role { get; set; }
+    public DateTime CreatedAt { get; set; }
+    public string UserId { get; set; } 
 }
